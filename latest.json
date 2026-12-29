@@ -1,15 +1,15 @@
 {
-  "version": "1.0.10",
-  "version_code": 5001101,
-  "published_at": "2026-12-29T21:53:21Z",
-  "notes": "Кузя VPN 1.0.10: проверка обновлений теперь идёт по трём зеркалам — Vercel → GitHub → Яндекс-Диск. Если манифест пришёл с GitHub, кнопка «Обновить» ведёт на APK в GitHub-релизе; если с Vercel — на Vercel; если с Яндекс-Диска — на Яндекс-Диск.",
+  "version": "1.0.11",
+  "version_code": 5001201,
+  "published_at": "2026-12-29T22:02:19Z",
+  "notes": "Кузя VPN 1.0.11: проверка обновлений теперь сначала идёт на GitHub, потом на Vercel, потом на Яндекс-Диск. Если манифест пришёл с GitHub, кнопка «Обновить» ведёт на APK из GitHub-релиза.",
   "apk": {
-    "name": "kuzya-1.0.10-fdroid-arm64-v8a.apk",
-    "size": 48467854,
-    "sha256": "ea2c52f8bcb83f5d00f60ee8430c5aef6b7997f4617ed798c5048a9e616d0a02",
-    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.10-fdroid-arm64-v8a.apk",
+    "name": "kuzya-1.0.11-fdroid-arm64-v8a.apk",
+    "size": 48465826,
+    "sha256": "78571a853d2e561448518e789944e437bcf43680b2f19dc34d41410f7451c8c9",
+    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.11-fdroid-arm64-v8a.apk",
     "mirrors": [
-      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.10/kuzya-1.0.10-fdroid-arm64-v8a.apk"
+      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.11/kuzya-1.0.11-fdroid-arm64-v8a.apk"
     ]
   }
 }
