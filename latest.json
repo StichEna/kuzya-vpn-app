@@ -1,0 +1,15 @@
+{
+  "version": "1.0.9",
+  "version_code": 5001001,
+  "published_at": "2026-12-29T13:28:34Z",
+  "notes": "Кузя VPN 1.0.9: чистое меню — в настройках три раздела (Авто-режим, Приложение, Интерфейс), в шторке — Настройки, Логи, О программе. Зеркала ленты: GitHub наравне с Vercel (по умолчанию Vercel → GitHub raw → jsDelivr → GitHub Pages → Яндекс.Диск), старый сохранённый порядок сам перейдёт на новый. На экране «О программе» — by StichEna and Vitya.",
+  "apk": {
+    "name": "kuzya-1.0.9-fdroid-arm64-v8a.apk",
+    "size": 48461934,
+    "sha256": "f3229fb5eccf0836cdd79fdf4f0c001f2a384286d8d258e3bca4bdf8a2f0620b",
+    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.9-fdroid-arm64-v8a.apk",
+    "mirrors": [
+      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.9/kuzya-1.0.9-fdroid-arm64-v8a.apk"
+    ]
+  }
+}
