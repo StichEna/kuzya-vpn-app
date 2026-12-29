@@ -1,15 +1,15 @@
 {
-  "version": "1.0.13",
-  "version_code": 5001401,
-  "published_at": "2026-12-29T23:28:07Z",
-  "notes": "Кузя VPN 1.0.13: автообновление — приложение само скачивает APK обновления, проверяет контрольную сумму SHA-256 и открывает системный установщик. Браузер остаётся запасным путём.",
+  "version": "1.0.14",
+  "version_code": 5001501,
+  "published_at": "2026-12-29T23:33:54Z",
+  "notes": "Кузя VPN 1.0.14: проверочный выпуск автообновления — обновление скачивается и ставится прямо из приложения.",
   "apk": {
-    "name": "kuzya-1.0.13-fdroid-arm64-v8a.apk",
-    "size": 48642526,
-    "sha256": "b27aea99cbd9750f877266796c7ed777366433a6b74f966f980339c234e4e958",
-    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.13-fdroid-arm64-v8a.apk",
+    "name": "kuzya-1.0.14-fdroid-arm64-v8a.apk",
+    "size": 48642530,
+    "sha256": "cb2d9ca69a5e5e0e019d79ac34d1e910b6d9ef30236f340ab0cde2557247ce83",
+    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.14-fdroid-arm64-v8a.apk",
     "mirrors": [
-      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.13/kuzya-1.0.13-fdroid-arm64-v8a.apk"
+      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.14/kuzya-1.0.14-fdroid-arm64-v8a.apk"
     ]
   }
 }
