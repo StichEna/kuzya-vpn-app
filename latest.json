@@ -1,15 +1,15 @@
 {
-  "version": "1.0.19",
-  "version_code": 5002001,
-  "published_at": "2026-12-30T00:52:15Z",
-  "notes": "Кузя VPN 1.0.19: кот во сне больше не замирает — после того как лёг и свернулся клубком, он продолжает дышать и пускает «z z Z» до конца настроения.",
+  "version": "1.0.20",
+  "version_code": 5002101,
+  "published_at": "2026-12-30T03:14:07Z",
+  "notes": "Кузя VPN 1.0.20: кот засыпает по-новому — плавное укладывание за 2.5 с (опускается на лапы, жмурится, неспешно сворачивается клубком), а во сне заметно дышит (4 %), свечение пульсирует в такт, «z z Z» крупнее и ярче. Старая поза-клубок больше не выбирается отдельно: сон всегда идёт через укладывание.",
   "apk": {
-    "name": "kuzya-1.0.19-fdroid-arm64-v8a.apk",
-    "size": 47584382,
-    "sha256": "e862954186fe9569286a6123a7f70b1c3bf34e0bc42a63807f4426d28d053ffe",
-    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.19-fdroid-arm64-v8a.apk",
+    "name": "kuzya-1.0.20-fdroid-arm64-v8a.apk",
+    "size": 47879434,
+    "sha256": "f4f5cf70c78f89e038278b41d5fce4525145fee01b3fe717f4c1a1c1104b8170",
+    "url": "https://kuzya-vpn-app.vercel.app/kuzya-1.0.20-fdroid-arm64-v8a.apk",
     "mirrors": [
-      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.19/kuzya-1.0.19-fdroid-arm64-v8a.apk"
+      "https://github.com/StichEna/kuzya-vpn-app/releases/download/v1.0.20/kuzya-1.0.20-fdroid-arm64-v8a.apk"
     ]
   }
 }
